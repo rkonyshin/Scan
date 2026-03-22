@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Personality Scan</title>
+<style>
+body {
+  background: black;
+  color: #00ff9c;
+  font-family: monospace;
+  text-align: center;
+  padding-top: 50px;
+}
+#box {
+  border: 2px solid #00ff9c;
+  display: inline-block;
+  padding: 20px;
+}
+</style>
+</head>
+<body>
+
+<div id="box">
+  <h2>Scanning personality...</h2>
+  <p id="text">Initializing...</p>
+</div>
+
+<script>
+let steps = [
+"Collecting data...",
+"Analyzing behavior...",
+"Checking memes history...",
+"Calculating IQ...",
+"Detecting cringe level...",
+"Finalizing results..."
+];
+
+let i = 0;
+let text = document.getElementById("text");
+
+function nextStep() {
+  if (i < steps.length) {
+    text.innerHTML = steps[i];
+    i++;
+    setTimeout(nextStep, 1500);
+  } else {
+    text.innerHTML = "✅ RESULT: Certified legend 😎<br>Got pranked by ex1ty.exe";
+  }
+}
+
+setTimeout(nextStep, 1000);
+</script>
+
+</body>
+</html>
